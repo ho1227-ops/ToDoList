@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="StyleCss.css">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+    
+<body>
+    <div>
+    <div class="sidebar">
+        <div class="Container"><h1>MyDay Web</h1></div>
+        <div class="Navigation">
+            <ul>
+                <button><a href="#myDay-content"><i class="fa-regular fa-house"></i> My Day</a></button><br>
+                <button><a href="#Important"><i class="fa-regular fa-star"></i> Important</a></button> <br>
+                <button><a href="#Planned"><i class="fa-regular fa-calendar"></i> Planned</a></button><br>
+                <button><a href="#All-Tasks"><i class="fa-regular fa-square-check"></i> All Tasks</a></button>
+            </ul>
+        </div>
+    </div>
+
+    <a href="AddTask.html"><button class="add-task-btn"><i class="fa-solid fa-plus"></i> Add Task</button></a>
+    
+    <div id="myDay-content">
+        <div class="mtDay-view">
+            <div class="my-day-header">
+                <img src="Sun.png" alt="Sun">
+                <div class="title-section">
+                    <h2>My Day</h2>
+                    <p id="date"></p>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <p>Today's Progress: <span class="completedToDay"> 1 </span> of <span class="counter"> 2 </span>completed</p>
+                <div class="progress-bar-container">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+
+            <div class="task-list">
+                <div class="task-item completed">
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <p class="task-title">Client meeting preparation</p>
+                        <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                    </div>
+                    <i class="fa-solid fa-star" id="star"></i>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <p class="task-title">Front End Campus</p>
+                        <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Important">
+        <div class="Important-view">
+            <div class="Important-header">
+                <img src="logo-star.png" alt="Important">
+                <div class="title-section">
+                    <h2>Important</h2>
+                    <span id="num-star"> 1 </span>
+                    <span>Tasks starred</span>
+
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <span class="process">Process</span>
+                <span><span class="num-import"> 0 </span> of <span class="counter"> 1 </span>completed</span>
+            </div>
+
+            <div class="task-list">
+                <div class="task-item">
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <p class="task-title">Client meeting preparation</p>
+                        <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                    </div>
+                    <i class="fa-solid fa-star" id="star"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Planned">
+        <div class="Planned-view">
+            <div class="Planned-header">
+                <img src="planned.png" alt="Planned">
+                <div class="title-section">
+                    <h2>Planned</h2>
+                    <span id="scheduled"></span>
+                    <span>tasks scheluled</span>
+                </div>
+            </div>
+
+            <div class="overdue-tasks">
+                <p><b>Overdue</b></p>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <p class="task-title">Front End Campus</p>
+                            <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">6 oct</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="today-tasks">
+                <p><b>Today</b></p>
+            <div class="task-list">
+                <div class="task-item">
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <p class="task-title">Client meeting preparation</p>
+                        <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                    </div>
+                    <i class="fa-solid fa-star" id="star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tomorow-tasks">
+                <p><b>Tomorow</b></p>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <p class="task-title">Client meeting preparation</p>
+                            <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Tomorow</span></p>
+                        </div>
+                        <i class="fa-solid fa-star" id="star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="this-week-tasks">
+                <p><b>This Week</b></p>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <p class="task-title">Client meeting preparation</p>
+                            <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">16 oct</span></p>
+                        </div>
+                        <i class="fa-solid fa-star" id="star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="All-Tasks">
+        <div class="All-Tasks-view">
+            <div class="All-Tasks-header">
+                <img src="all.png" alt="All Tasks">
+                <div class="title-section">
+                    <h2>All Tasks</h2>
+                    <span id="total"> 2 </span>
+                    <span>total</span>
+                    <span id="completed"> 1 </span>
+                    <span>completed</span>
+
+                </div>
+            </div>
+            <div class="W-P-tasks">
+                <span class="buttomAWP all active">All</span>
+                <span class="buttomAWP work">Work</span>
+                <span class="buttomAWP personal">Personal</span>
+            </div>
+            <div class="work-tasks">
+                <p><b>Work</b></p>
+                <div class="task-list">
+                    <div class="task-item">
+                        <input type="checkbox">
+                        <div class="task-details">
+                            <p class="task-title">Front End Campus</p>
+                            <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="personal-tasks">
+                <p><b>Personal</b></p>
+            <div class="task-list">
+                <div class="task-item">
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <p class="task-title">Client meeting preparation</p>
+                        <p class="task-meta"><span class="to-do">Work</span>  <i class="fa-regular fa-calendar"></i><span class="day">Today</span></p>
+                    </div>
+                    <i class="fa-solid fa-star" id="star"></i>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="JS.js"></script>
+</body>
+</html>

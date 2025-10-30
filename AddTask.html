@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="StyleCss.css">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="addtaskcss.css">
+    <title>Add Task</title>
+</head>
+<body>
+    <div class="AddTask">
+        <div class="DialogHeader">
+            <h2 class="primitive-h">Add New Task</h2>
+            <p class="primitive-p">Create a new task with details like priority, tags, and due date</p>
+        </div>
+
+        <form class="AddtaskModel">
+            <div class="primitive-label">
+            <label for="title">Title: <span class="requered" style="color: red;">*</span></label><br>
+            <input type="text" id="task" placeholder="What do you want to do?"><br>
+            <p>Press Enter to Add, Shift+Enter to add and stay open</p>
+            </div>
+
+            <div class="primitive-label">
+                <label for="discription">Discription</label><br>
+                <textarea id="discription" placeholder="Add more details..."></textarea>
+            </div>
+
+            <div class="primitive-label">
+                <label for="due-date">Due Date</label><br>
+                <div class="input-with-icon">
+                    <input type="text" id="due-date" placeholder="mm/dd/yyyy">
+                    <span><i class="fa-regular fa-calendar"></i></span>
+                </div>
+                <p>Pick a date or choose Today / Tomorow</p>
+            </div>
+
+            <div class="primitive-label">
+                <label for="priority"></label>
+                <div class="priority-options">
+                    <button type="button" class="priority-btn">Low</button>
+                    <button type="button" class="priority-btn ">Medium</button>
+                    <button type="button" class="priority-btn active">High</button>
+                </div>
+            </div>
+
+            <div class="primitive-label">
+                <label for="tags">Tags</label><br>
+                <input type="text" id="tags" placeholder="Add Tags...">
+                <p>Press Enter to add tag. Max 6 tags.</p>
+            </div>
+            
+            <div class="primitive-label">
+                <label for="status">Status</label><br>
+                <select id="status">
+                    <option>To Do</option>
+                    <option> Work</option>
+                    <option> Personal</option>
+                </select>
+            </div>
+            <div class="footer">
+            <input type="submit" value="Add Task" class="add-task">
+            <button id="cancel">Cancel</button>
+            </div>
+        </form>
+    </div>
+    <script src="JS.js"></script>
+</body>
+</html>
